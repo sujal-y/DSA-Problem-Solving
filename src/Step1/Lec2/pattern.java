@@ -107,10 +107,12 @@ public class pattern {
     centered_pyramid(height);
     reversed_centered_pyramid(height);
     }
+
     public static void base_left_triangle(int height) {
         left_triangle(height);
         reverse_left_triangle(height-1);
     }
+
     public static void left_triangle_with_0_and_1s(int height){
         int n = 1 ;
         for (int i = 0; i < height; i++) {
@@ -119,7 +121,6 @@ public class pattern {
                 if(n == 0){
                 n++;}
                 else{n--;}
-
             }
             if (i%2 == 0){
                 n = 0;
@@ -132,21 +133,63 @@ public class pattern {
         }
     }
 
+    public static void double_tower(int height) {
+        int gap = 2*(height-1);
+
+        int n =1;
+        int m =1;
+        for (int i = 0; i < height; i++) {
+            //left triangle
+            for (int j = 0; j <= i; j++) {
+                System.out.print(n++);
+            }
+            //gap
+            for (int j = 0; j <gap ; j++) {
+                System.out.printf(" ");
+            }
+            gap -=2;
+            //right triangle
+            for (int j = 0; j <= i; j++) {
+                System.out.printf(String.valueOf(--n));
+            }
+            n=1;
+            System.out.println();
+
+        }
+
+    }
+    public static void pyramid_with_increasing_number_count(int height) {
+        int num =1;
+        for (int i = 0; i <= height; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.printf(num + " ");
+                num++;
+            }
+            System.out.println();
+
+        }
+    }
+
+
+
 
 
 
     public static void main(String[] args){
-        box(3,4);
-        left_triangle(5);
-        left_triangle_with_number(5);
-        left_triangle_with_progressing_number(5);
-        reverse_left_triangle(5);
-        reverse_left_triangle_with_number(5);
-        centered_pyramid(5);
-        reversed_centered_pyramid(5);
-        diamond(5);
-        base_left_triangle(5);
-        left_triangle_with_0_and_1s(5);
+//        box(3,4);
+//        left_triangle(5);
+//        left_triangle_with_number(5);
+//        left_triangle_with_progressing_number(5);
+//        reverse_left_triangle(5);
+//        reverse_left_triangle_with_number(5);
+//        centered_pyramid(5);
+//        reversed_centered_pyramid(5);
+//        diamond(5);
+//        base_left_triangle(5);
+//        left_triangle_with_0_and_1s(5);
+//        double_tower(4);
+//        pyramid_with_increasing_number_count(5);
+
 
 
        
