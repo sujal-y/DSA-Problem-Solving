@@ -1,0 +1,131 @@
+package Step1.Lec2;
+
+public class pattern {
+    public static void box(int height,int width){
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j < width; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+    public static void left_triangle(int height){
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+
+        }
+    }
+    public static void left_triangle_with_number(int height){
+        int n =1;
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print(n);
+            }
+            n++;
+            System.out.println();
+
+        }
+    }
+    public static void left_triangle_with_progressing_number(int height){
+        int n = 1 ;
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print(n);
+                n++;
+            }
+            n = 1;
+            System.out.println();
+
+        }
+    }
+    public static void reverse_left_triangle(int height){
+        for (int i = 0; i < height; i++) {
+            for (int j = height; j > i; j--) {
+                System.out.print("*");
+            }
+            System.out.println();
+
+        }
+    }
+
+    public static void reverse_left_triangle_with_number(int height){
+        int n=1;
+        for (int i = 0; i < height; i++) {
+            for (int j = height; j > i; j--) {
+                System.out.print(n);
+                n++;
+            }
+            n=1;
+            System.out.println();
+        }
+
+    }
+
+    public static void centered_pyramid(int height){
+        int local_height = height;
+        int local_stars =1;
+        for (int i = 0; i < height; i++) {
+
+            for (int j = 1; j < local_height; j++) {
+                System.out.print(" ");
+            }
+            local_height--;
+            for (int j = 0; j < local_stars; j++) {
+                System.out.print("*");
+            }
+            local_stars +=2;
+            System.out.println();
+
+        }
+
+    }
+    public static void reversed_centered_pyramid(int height){
+        int highest_star_count = height + (height-1);
+
+
+        int local_height = 0;
+        int local_stars =1;
+        for (int i = 0; i < height; i++) {
+
+            for (int j = 0; j < local_height; j++) {
+                System.out.print(" ");
+            }
+            local_height++;
+            for (int j = 0; j < highest_star_count; j++) {
+                System.out.print("*");
+            }
+            highest_star_count -=2;
+            System.out.println();
+
+        }
+
+    }
+    public static void diamond(int height) {
+    centered_pyramid(height);
+    reversed_centered_pyramid(height);
+    }
+    public static void base_left_triangle(int height) {
+        left_triangle(height);
+        reverse_left_triangle(height-1);
+    }
+
+
+
+
+    public static void main(String[] args){
+        box(3,4);
+        left_triangle(5);
+        left_triangle_with_number(5);
+        left_triangle_with_progressing_number(5);
+        reverse_left_triangle(5);
+        reverse_left_triangle_with_number(5);
+        centered_pyramid(5);
+        reversed_centered_pyramid(5);
+        diamond(5);
+        base_left_triangle(5);
+       
+    }
+}
