@@ -111,6 +111,26 @@ public class pattern {
         left_triangle(height);
         reverse_left_triangle(height-1);
     }
+    public static void left_triangle_with_0_and_1s(int height){
+        int n = 1 ;
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print(n);
+                if(n == 0){
+                n++;}
+                else{n--;}
+
+            }
+            if (i%2 == 0){
+                n = 0;
+            }
+            else{
+                n=1;
+            }
+            System.out.println();
+
+        }
+    }
 
 
 
@@ -126,6 +146,9 @@ public class pattern {
         reversed_centered_pyramid(5);
         diamond(5);
         base_left_triangle(5);
+        left_triangle_with_0_and_1s(5);
+
+
        
     }
 }
