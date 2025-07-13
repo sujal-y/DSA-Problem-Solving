@@ -1,7 +1,7 @@
 package Step1.Lec4;
 import java.util.ArrayList;
 import java.util.Collections;
-public class main {
+public class Main {
 
     public static void count_digits(int num){
         int counter = 0;
@@ -9,7 +9,7 @@ public class main {
             num/=10;
             counter++;
         }
-        System.out.println("Total digits = "+counter);
+        System.out.printf("Total digits = %d%n", counter);
     }
     public static void reverse_digits(int num){
 
@@ -18,16 +18,16 @@ public class main {
             reversed = reversed*10 + (num%10);
             num/=10;
         }
-        System.out.println("reversed digits = "+reversed);
+        System.out.printf("reversed digits = %d%n", reversed);
     }
     public static void palindrome(int num){
-        int intital_num = num;
+        int initial_num = num;
         int reversed =0;
         while(num>0){
             reversed = reversed*10 + (num%10);
             num/=10;
         }
-        if(intital_num == reversed){
+        if(initial_num == reversed){
             System.out.println("palindrome");
         }
         else{
@@ -56,19 +56,18 @@ public class main {
             n++;
         }
         factors_of_num2.add(num2);
-        System.out.println("factors of " + num1 +factors_of_num1);
-        System.out.println("factors of " + num2 +factors_of_num2);
-        ArrayList<Integer> common = factors_of_num1;
-        common.retainAll(factors_of_num2);
-        System.out.println("common items = "+common);
-        int hcf = Collections.max(common);
-        System.out.println("highest common factor is "+hcf);
+        System.out.printf("factors of %d%s%n", num1, factors_of_num1);
+        System.out.printf("factors of %d%s%n", num2, factors_of_num2);
+        factors_of_num1.retainAll(factors_of_num2);
+        System.out.printf("common items = %s%n", factors_of_num1);
+        int hcf = Collections.max(factors_of_num1);
+        System.out.printf("highest common factor is %d%n", hcf);
 
     }
     public static void gcd_better(int num1,int num2){
         int min = Math.min(num1,num2);
         int gcd=1;
-        for (int i = min/2; i < min; i--) {
+        for (int i = min; i >1; i--) {
             if(min%i == 0){
                 if (num1%i ==0 && num2%i ==0){
                     gcd =i;
@@ -76,7 +75,7 @@ public class main {
                 }
             }
         }
-        System.out.println("gcd is "+ gcd);
+        System.out.printf("gcd is %d%n", gcd);
 
     }
     public static void armstrong(int num){
@@ -90,7 +89,7 @@ public class main {
         num =real_num;
         int j =0;
         while (j<counter){
-            sum += Math.pow(num%10,counter);
+            sum += (int) Math.pow(num%10,counter);
             num/=10;
             j++;
         }
@@ -106,37 +105,38 @@ public class main {
         int i =1;
         while(i<=num){
             if (num%i == 0){
-                System.out.printf(i+ " ");
+                System.out.printf("%d ".formatted(i));
             }
             i++;
 
         }
     }
-    public static void isprime(int num){
+    public static void is_prime(int num){
         int i = 2;
-        boolean isprime= true;
+        boolean prime= true;
         while(i<=num/2){
-            if(num%i==0){
-                isprime = false;
+            if (num % i == 0) {
+                prime = false;
+                break;
             }
             i++;
         }
-        System.out.println("prime:-  "+isprime);
+        System.out.printf("prime:-  %s%n", prime);
     }
 
 
 
 
 
-    public static void main(String[] args){
-//        count_digits(470);
-//        reverse_digits(4972);
-//        palindrome(12121);
-//        gcd_brute_force(20,15);
-//        gcd_better(20,15);
-//        armstrong(153);
-//        print_all_divisors(36);
-        isprime(52);
+    public static void main(){
+        count_digits(470);
+        reverse_digits(4972);
+        palindrome(12121);
+        gcd_brute_force(10, 5);
+        gcd_better(10, 5);
+        armstrong(153);
+        print_all_divisors(36);
+        is_prime(52);
 
 
     }

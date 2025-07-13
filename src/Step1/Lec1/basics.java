@@ -64,7 +64,7 @@ public class basics {
         }
 
     }
-    public static void main(String[] args){
+    public static void main(){
         printNumber(new Scanner(System.in));
         grade(54);
         which_day(6);

@@ -1,10 +1,9 @@
 package Step1.Lec3;
 
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 
-public class main {
-    public static void main(String[] args) {
+public class Main {
+    public static void main() {
         ArrayList<String> cart = new ArrayList<>();
         cart.add("lays");
         cart.add("coke");

@@ -87,7 +87,6 @@ public class pattern {
 
 
         int local_height = 0;
-        int local_stars =1;
         for (int i = 0; i < height; i++) {
 
             for (int j = 0; j < local_height; j++) {
@@ -137,7 +136,6 @@ public class pattern {
         int gap = 2*(height-1);
 
         int n =1;
-        int m =1;
         for (int i = 0; i < height; i++) {
             //left triangle
             for (int j = 0; j <= i; j++) {
@@ -145,7 +143,7 @@ public class pattern {
             }
             //gap
             for (int j = 0; j <gap ; j++) {
-                System.out.printf(" ");
+                System.out.print(" ");
             }
             gap -=2;
             //right triangle
@@ -162,7 +160,7 @@ public class pattern {
         int num =1;
         for (int i = 0; i <= height; i++) {
             for (int j = 0; j < i; j++) {
-                System.out.printf(num + " ");
+                System.out.printf("%d ".formatted(num));
                 num++;
             }
             System.out.println();
@@ -175,20 +173,20 @@ public class pattern {
 
 
 
-    public static void main(String[] args){
-//        box(3,4);
-//        left_triangle(5);
-//        left_triangle_with_number(5);
-//        left_triangle_with_progressing_number(5);
-//        reverse_left_triangle(5);
-//        reverse_left_triangle_with_number(5);
-//        centered_pyramid(5);
-//        reversed_centered_pyramid(5);
-//        diamond(5);
-//        base_left_triangle(5);
-//        left_triangle_with_0_and_1s(5);
-//        double_tower(4);
-//        pyramid_with_increasing_number_count(5);
+    public static void main(){
+        box(3,4);
+        left_triangle(5);
+        left_triangle_with_number(5);
+        left_triangle_with_progressing_number(5);
+        reverse_left_triangle(5);
+        reverse_left_triangle_with_number(5);
+        centered_pyramid(5);
+        reversed_centered_pyramid(5);
+        diamond(5);
+        base_left_triangle(5);
+        left_triangle_with_0_and_1s(5);
+        double_tower(4);
+        pyramid_with_increasing_number_count(5);
 
 
 
