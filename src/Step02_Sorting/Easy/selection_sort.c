@@ -1,5 +1,10 @@
-//selection sort
 #include<stdio.h>
+/**
+ * Problem: selection sort
+ * Tracker: https://app.notion.com/p/Patterns-37b8d63dcb4580aa9fbbc41ab8fce19e?v=37a8d63dcb45807e9412000cc44b8c9d&source=copy_link
+ * Time: $O(n^2)$
+ * Space: $O(1)$
+ */
 
 void swap(int *x ,int*y){
     int temp = *x;
