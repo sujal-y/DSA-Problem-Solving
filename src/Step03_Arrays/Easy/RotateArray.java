@@ -1,7 +1,11 @@
 package Step03_Arrays.Easy;
-
 import java.util.Arrays;
-
+/**
+ * Problem: Given an array of integers, rotating array of elements by k elements either left or right.
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(N)$
+ * Space: $O(1)$
+ */
 public class RotateArray {
 
     //approach 1: best optimised O(N) time and O(1) space

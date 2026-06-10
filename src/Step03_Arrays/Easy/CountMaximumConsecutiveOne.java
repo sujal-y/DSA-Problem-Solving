@@ -1,4 +1,10 @@
 package Step03_Arrays.Easy;
+/**
+ * Problem: CountMaximumConsecutiveOne
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(n)$
+ * Space: $O(1)$
+ */
 //Problem Statement: Given an array that contains only 1 and 0 return the count of maximum consecutive ones in the array..
 public class CountMaximumConsecutiveOne {
 

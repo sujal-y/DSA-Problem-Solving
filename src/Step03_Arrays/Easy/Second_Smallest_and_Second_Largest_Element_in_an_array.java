@@ -1,4 +1,10 @@
 package Step03_Arrays.Easy;
+/**
+ * Problem: Find Second Smallest and Second Largest Element in an array
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(n)$
+ * Space: $O(1)$
+ */
 //Find Second Smallest and Second Largest Element in an array
 
 //Problem Statement: Given an array,

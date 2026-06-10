@@ -1,4 +1,10 @@
 package Step03_Arrays.Easy;
+/**
+ * Problem: check if array is sorted
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(n)$
+ * Space: $O(1)$
+ */
 //Problem Statement: Given an array of size n, write a program to check if the given array
 // is sorted in (ascending / Increasing / Non-decreasing) order or not. If the
 //array is sorted then return True, Else return False.

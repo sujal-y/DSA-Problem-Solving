@@ -1,5 +1,11 @@
 package Step03_Arrays.Easy;
 import java.util.HashSet;
+/**
+ * Problem: Find the Missing Number
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O()$
+ * Space: $O()$
+ */
 //Given an array arr[] of size n-1 with distinct integers in the range of [1, n]. This array represents a permutation
 //of the integers from 1 to n with one element missing. Find the missing element in the array.
 //Input: arr[] = [8, 2, 4, 5, 3, 7, 1]

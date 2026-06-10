@@ -1,12 +1,20 @@
 package Step03_Arrays.Easy;
-
 import java.util.Arrays;
+/**
+ * Problem: RemoveDuplicateFromSortedArray
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(n)$
+ * Space: $O(1)$
+ */
 
 public class RemoveDuplicateFromSortedArray {
     public static int removeDuplicates(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            return 0;
+        }
         int i =0 , j=0;
         int unique_elements = 1;
-        for (j = 0; j < nums.length; j++) {
+        for (j = 1; j < nums.length; j++) {
             if(nums[j] == nums[i]){
                 //repeated element
                 continue;
