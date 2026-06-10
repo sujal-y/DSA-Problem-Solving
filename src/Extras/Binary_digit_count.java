@@ -1,3 +1,5 @@
+package Extras;
+
 public class Binary_digit_count {
     static int count_binary_digits(int num){
         if(num == 1){

@@ -1,10 +1,10 @@
-package Step1.Lec6;
+package Step01_Basics;
 
 import java.util.HashMap;
 import java.util.Map;
 
 //hashing storing the data beforehand, preprocessing
-public class Main {
+public class BasicHashing {
     public static void frequency(int[] arr){
         HashMap<Integer, Integer> store = new HashMap<>();
         //          key - map
@@ -52,7 +52,7 @@ public class Main {
     }
 
 
-    public static void main(){
+    public static void main(String[] args){
         int[] array = {1,2,3,2,3,1,3,3,5};
         frequency(array);
         highest_lowest_frequency(array);

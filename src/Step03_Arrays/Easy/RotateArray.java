@@ -1,4 +1,4 @@
-package Step3.Easy;
+package Step03_Arrays.Easy;
 
 import java.util.Arrays;
 

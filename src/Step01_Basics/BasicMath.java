@@ -1,7 +1,7 @@
-package Step1.Lec4;
+package Step01_Basics;
 import java.util.ArrayList;
 import java.util.Collections;
-public class Main {
+public class BasicMath {
 
     public static void count_digits(int num){
         int counter = 0;
@@ -128,7 +128,7 @@ public class Main {
 
 
 
-    public static void main(){
+    public static void main(String[] args){
         count_digits(470);
         reverse_digits(4972);
         palindrome(12121);

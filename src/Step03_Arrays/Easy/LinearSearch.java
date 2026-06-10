@@ -1,4 +1,4 @@
-package Step3.Easy;
+package Step03_Arrays.Easy;
 
 public class LinearSearch {
     public static int linearSearch(int[] nums, int key){

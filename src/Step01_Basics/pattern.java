@@ -1,5 +1,10 @@
-package Step1.Lec2;
-
+package Step01_Basics;
+/**
+ * Problem: patterns
+ * Tracker: https://app.notion.com/p/Patterns-37b8d63dcb4580aa9fbbc41ab8fce19e?v=37a8d63dcb45807e9412000cc44b8c9d&source=copy_link
+ * Time: $O(-)$
+ * Space: $O(-)$
+ */
 public class pattern {
     public static void box(int height,int width){
         for (int i = 0; i < height; i++) {
@@ -9,6 +14,7 @@ public class pattern {
             System.out.println();
         }
     }
+
     public static void left_triangle(int height){
         for (int i = 0; i < height; i++) {
             for (int j = 0; j <= i; j++) {
@@ -173,7 +179,7 @@ public class pattern {
 
 
 
-    public static void main(){
+    public static void main(String[] args){
         box(3,4);
         left_triangle(5);
         left_triangle_with_number(5);

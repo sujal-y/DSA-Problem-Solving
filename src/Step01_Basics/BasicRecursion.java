@@ -1,9 +1,9 @@
-package Step1.Lec5;
+package Step01_Basics;
 //recursion
 
 import java.util.Arrays;
 
-public class Main {
+public class BasicRecursion {
     public static void printing_numbers(int n){
         System.out.println(n);
         if (n == 1) {
@@ -76,7 +76,7 @@ public class Main {
 
 
 
-    public static void main() {
+    public static void main(String[] args) {
 
         printing_numbers(5);
         print_name(5);

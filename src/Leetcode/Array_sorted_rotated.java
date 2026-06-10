@@ -20,7 +20,7 @@ class solution1752{
             }
         }
 
-        if(needs_to_be_rotated == false){
+        if(!needs_to_be_rotated){
             return true;
         }
 
@@ -31,11 +31,7 @@ class solution1752{
             }
         }
 
-        if (nums[nums.length - 1] > nums[0]) {
-            return false;
-        }
-
-        return true;
+        return nums[nums.length - 1] <= nums[0];
     }
 }
 

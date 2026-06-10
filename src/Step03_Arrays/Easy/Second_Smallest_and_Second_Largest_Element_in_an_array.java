@@ -1,4 +1,4 @@
-package Step3.Easy;
+package Step03_Arrays.Easy;
 //Find Second Smallest and Second Largest Element in an array
 
 //Problem Statement: Given an array,

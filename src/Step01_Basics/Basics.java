@@ -1,6 +1,12 @@
-package Step1.Lec1;
+package Step01_Basics;
 import java.util.Scanner;
-public class basics {
+/**
+ * Problem: Basic Input/Output
+ * Tracker: https://www.notion.so/Basic-Input-Output-37b8d63dcb458073b268d10ea182db1c?source=copy_link
+ * Time: $O(n)$
+ * Space: $O(n)$
+ */
+public class Basics {
     //1
     public static void printNumber(Scanner sc) {
         int n = sc.nextInt();
@@ -64,7 +70,7 @@ public class basics {
         }
 
     }
-    public static void main(){
+    public static void main(String[] args){
         printNumber(new Scanner(System.in));
         grade(54);
         which_day(6);
