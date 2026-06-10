@@ -1,6 +1,12 @@
 package Step01_Basics;
 import java.util.ArrayList;
 import java.util.Collections;
+/**
+ * Problem: Basic Math
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(-)$
+ * Space: $O(-)$
+ */
 public class BasicMath {
 
     public static void count_digits(int num){

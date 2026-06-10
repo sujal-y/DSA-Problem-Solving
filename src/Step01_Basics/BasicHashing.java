@@ -1,8 +1,13 @@
 package Step01_Basics;
-
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * Problem: BasicHashing
+ * Tracker: <a href="https://app.notion.com/p/37a8d63dcb458077bacefe1ff7431f7f?v=37a8d63dcb45800e9fae000ceedadda2&source=copy_link">Open DSA Dashboard</a>
+ * Time: $O(better)$
+ * Space: $O(more)$
+ */
 //hashing storing the data beforehand, preprocessing
 public class BasicHashing {
     public static void frequency(int[] arr){
