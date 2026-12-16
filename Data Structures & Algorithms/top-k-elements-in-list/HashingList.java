@@ -10,6 +10,10 @@ class Solution {
         //extract map to the List
         List<Integer> uniqueNums = new ArrayList<>(map.keySet());
         uniqueNums.sort((a, b) -> map.get(b) - map.get(a));
+        //sorting works like
+        //b-a:+ve moves b before a
+        //b-a:-ve a before b
+        //b-a:0 stays same
 
         //put list in a array and return k elements
         int[] result = new int[k];
