@@ -27,3 +27,9 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Sandbox ###
+Data Structures & Algorithms/
+sandbox/
+.idea/
+*.iml
